@@ -1,0 +1,138 @@
+:root{
+    --frase-principal: #ffffff;
+    --cinza-secundario: #c0c0c0;
+    --botao-azul: #167bf7;
+    --cor-de-fundo: #000000;
+    --fonte-principal: 'inter';
+    --botao-efeito: #ff0000;
+}
+
+body{
+    background-color: var(--cor-de-fundo);
+    color: var(--frase-principal);
+    font-family: var(--fonte-principal);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.principal{
+    background-image: url("img/pobreflix.png");
+    background-repeat: no-repeat;
+    background-position: 40em -5em;
+    background-size: 850px;
+    text-align: center;
+}
+
+.container{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.container_botao{
+    background-color: var(--botao-azul);
+    border-radius: 5px;
+    padding: 1em;
+    color: var(--frase-principal);
+    display: block;
+    text-decoration: none;
+    margin: 1em 0 1em 0;
+    margin: 1em;
+}
+
+.botao_secundario{
+    background-color: transparent;
+    border: 2px solid var(--frase-principal);
+}
+
+.container_aviso{
+    font-size: 14px;
+    color: var(--cinza-secundario);
+    margin: 0 1em;
+}
+
+.container_titulo{
+    font-size: 28px;
+    font-weight: 700;
+    margin: 1em;
+}
+
+.container_div{
+    margin: 0 2em;
+}
+
+.secundario_imagem{
+    width: 100%;
+}
+
+.secundario{
+    align-items: center;
+    margin: 0 1em;
+}
+
+.descricao_titulo{
+    font-weight: 700;
+    font-size: 48px;
+    margin-bottom: 0.2em;
+}
+
+.descricao_texto{
+    color:var(--cinza-secundario);
+}
+
+.descricao_section3{
+    font-size: 30px;
+}
+
+.secundario_botao{
+    display: inline-block;
+    margin-top: 1em;
+}
+
+.container_descricao{
+    padding: 2em;
+}
+
+.dispositivos_lista{
+    display:flex;
+    justify-content: center;
+    list-style-type: none;
+    margin: 2em 0;
+}
+
+.dispositivos{
+    text-align: center;
+}
+
+.rodape{
+    text-align: center;
+    margin: 5em 3em;
+}
+
+.rodape_lista{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 1em;
+}
+
+.lista_link a{
+    text-decoration: none;
+    color: var(--frase-principal);
+    margin-left: 1.5em;
+}
+
+.rodape_texto{
+    margin: 1em 0;
+    color: var(--cinza-secundario);
+    font-size: 14px;
+}
+
+.container_botao:hover{
+    background-color:var(--botao-efeito);
+}
+
+.lista_link a:hover{
+    color:yellow;
+    font-size: 50px;
+}
